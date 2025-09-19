@@ -1,0 +1,85 @@
+/* Base calendar card */
+.custom-calendar {
+  background: #FBFBF2; /* cream */
+  border: none;
+  border-radius: 1rem;
+  padding: 1rem;
+  font-family: 'Playfair Display', serif;
+  color: #4A5759; /* taupe */
+  width: 100%;
+  transform: scale(0.85);   /* shrink the whole calendar */
+  transform-origin: top;    /* keep it anchored at the top */
+}
+
+/* Navigation bar (month/year) */
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.react-calendar__navigation button {
+  color: #4A5759;
+  font-weight: 600;
+  font-size: 1rem;
+  background: none;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.react-calendar__navigation button:hover {
+  background-color: #CFD2CD; /* mist green */
+  color: #847577; /* plum accent */
+}
+
+/* Weekday headers (Mon, Tue...) */
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #A6A2A2; /* muted taupe */
+  margin-bottom: 0.25rem;
+}
+
+/* Each day cell */
+.react-calendar__tile {
+  padding: 0.75rem 0.25rem;
+  text-align: center;
+  border-radius: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect on days */
+.react-calendar__tile:hover {
+  background-color: #E5E6E4; /* light gray */
+  color: #4A5759;
+  transform: scale(1.05);
+}
+
+/* Today’s date highlight */
+.react-calendar__tile--now {
+  background: #B0C4B1 !important; /* soft sage green */
+  color: #4A5759 !important;
+  font-weight: bold;
+  box-shadow: 0 0 0 2px #CFD2CD inset;
+}
+
+/* Selected day */
+.react-calendar__tile--active {
+  background: #847577 !important; /* plum accent */
+  color: #FBFBF2 !important; /* cream text */
+  font-weight: bold;
+}
+
+/* Event marker dot */
+.react-calendar__tile .event-dot {
+  display: block;
+  width: 6px;
+  height: 6px;
+  margin: 4px auto 0;
+  background: #4A5759; /* taupe dot */
+  border-radius: 50%;
+}
